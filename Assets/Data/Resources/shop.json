@@ -1,0 +1,31 @@
+{
+  "sections": [
+    {
+      "type": "powerup",
+      "title": "Powerups",
+      "hint": "Use them during a run",
+      "items": [
+        { "id": "shield", "name": "Shield", "text": "Blocks one hit", "price": 5 },
+        { "id": "doubleScore", "name": "Double Score", "text": "Lasts {seconds} seconds", "price": 8, "seconds": 10 }
+      ]
+    },
+    {
+      "type": "player",
+      "title": "Player themes",
+      "items": [
+        { "id": "classic", "name": "Classic", "price": 0, "ball": "#397FA0", "trail": "#397FA0" },
+        { "id": "ember", "name": "Ember", "price": 25, "ball": "#D9480F", "trail": "#FF9F1C" },
+        { "id": "forest", "name": "Forest", "price": 40, "ball": "#1F7A45", "trail": "#74B843" }
+      ]
+    },
+    {
+      "type": "world",
+      "title": "World themes",
+      "items": [
+        { "id": "classicRing", "name": "Classic", "price": 0, "ring": "#000000", "obstacle": "#000000" },
+        { "id": "navy", "name": "Navy", "price": 30, "ring": "#2B5FA8", "obstacle": "#12294A" },
+        { "id": "copper", "name": "Copper", "price": 50, "ring": "#B0601E", "obstacle": "#54290C" }
+      ]
+    }
+  ]
+}

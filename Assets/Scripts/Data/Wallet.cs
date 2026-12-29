@@ -13,5 +13,13 @@ namespace Data
             if (amount > 0)
                 PlayerPrefsSaveService.Main.SaveInt(CoinsKey, Coins + amount);
         }
+
+        public static bool TrySpend(int amount)
+        {
+            if (amount < 0 || amount > Coins)
+                return false;
+            PlayerPrefsSaveService.Main.SaveInt(CoinsKey, Coins - amount);
+            return true;
+        }
     }
 }

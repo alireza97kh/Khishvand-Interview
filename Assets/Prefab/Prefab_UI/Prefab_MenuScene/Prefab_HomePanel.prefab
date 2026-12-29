@@ -1382,3 +1382,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   coinText: {fileID: 4287433893846297108}
   onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
+  onCoinsSpent: {fileID: 11400000, guid: ae1b1818eae17714c902277a83c6825a, type: 2}
