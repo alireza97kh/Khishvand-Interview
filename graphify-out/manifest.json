@@ -1,0 +1,212 @@
+{
+  "Assets/Scripts/AudioManger/AudioManager.cs": {
+    "mtime": 1798533898.9705088,
+    "seen": 1798535882.7387128,
+    "ast_hash": "5940d27e37e1d63c6df4e0fb2de52790",
+    "semantic_hash": "5940d27e37e1d63c6df4e0fb2de52790"
+  },
+  "Assets/Scripts/DataStructure/PlayerInfo.cs": {
+    "mtime": 1798533899.0366907,
+    "seen": 1798535882.7387185,
+    "ast_hash": "e1b05ed1f33cf2460fdcf75f7ac272de",
+    "semantic_hash": "e1b05ed1f33cf2460fdcf75f7ac272de"
+  },
+  "Assets/Scripts/Data/LeaderBoardData.cs": {
+    "mtime": 1798533898.993587,
+    "seen": 1798535882.7387211,
+    "ast_hash": "a497920c71b3ee9f0225ae4191811c3e",
+    "semantic_hash": "a497920c71b3ee9f0225ae4191811c3e"
+  },
+  "Assets/Scripts/Data/PlayerScoreComparer.cs": {
+    "mtime": 1798533899.0096743,
+    "seen": 1798535882.7387226,
+    "ast_hash": "42771dbe364f3dd313181987546d61d4",
+    "semantic_hash": "42771dbe364f3dd313181987546d61d4"
+  },
+  "Assets/Scripts/Enums/SoundType.cs": {
+    "mtime": 1798533899.056903,
+    "seen": 1798535882.7387238,
+    "ast_hash": "4358c5963ceace2fbe43563f3fa790e2",
+    "semantic_hash": "4358c5963ceace2fbe43563f3fa790e2"
+  },
+  "Assets/Scripts/Enums/UI/LeaderBoardTabType.cs": {
+    "mtime": 1798533899.084307,
+    "seen": 1798535882.7387252,
+    "ast_hash": "97520102a2851554482965cb8a439f9f",
+    "semantic_hash": "97520102a2851554482965cb8a439f9f"
+  },
+  "Assets/Scripts/Enums/UI/TabType.cs": {
+    "mtime": 1798533899.0989063,
+    "seen": 1798535882.7387266,
+    "ast_hash": "b260ebba37f6fbc16d7bd390dd087875",
+    "semantic_hash": "b260ebba37f6fbc16d7bd390dd087875"
+  },
+  "Assets/Scripts/Export/PlayerDataJsonExporter.cs": {
+    "mtime": 1798533899.121182,
+    "seen": 1798535882.7387276,
+    "ast_hash": "eaa7e7898a733d0dac988c924e5668c6",
+    "semantic_hash": "eaa7e7898a733d0dac988c924e5668c6"
+  },
+  "Assets/Scripts/GameCore/BallController.cs": {
+    "mtime": 1798533899.1444595,
+    "seen": 1798535882.7387288,
+    "ast_hash": "73386096dd65f39be6c81a50516d3636",
+    "semantic_hash": "73386096dd65f39be6c81a50516d3636"
+  },
+  "Assets/Scripts/GameCore/GameVisualScaleOnLandscape.cs": {
+    "mtime": 1798533899.15865,
+    "seen": 1798535882.73873,
+    "ast_hash": "382d7a01f53b3172dd99b92c9e879602",
+    "semantic_hash": "382d7a01f53b3172dd99b92c9e879602"
+  },
+  "Assets/Scripts/GameCore/ObstacleManager.cs": {
+    "mtime": 1798533899.172858,
+    "seen": 1798535882.738731,
+    "ast_hash": "1a38ce92dd68d31089dcbda37c1b90da",
+    "semantic_hash": "1a38ce92dd68d31089dcbda37c1b90da"
+  },
+  "Assets/Scripts/OrientationLock/OrientationLock.cs": {
+    "mtime": 1798533899.1976564,
+    "seen": 1798535882.7387326,
+    "ast_hash": "9ab2146b056f2854758bc654bae84bae",
+    "semantic_hash": "9ab2146b056f2854758bc654bae84bae"
+  },
+  "Assets/Scripts/Script_ScriptableObjects/GameEvents/IntEvent.cs": {
+    "mtime": 1798533899.2513707,
+    "seen": 1798535882.7387338,
+    "ast_hash": "846f01ea86dcce9cfb96d26924008a5f",
+    "semantic_hash": "846f01ea86dcce9cfb96d26924008a5f"
+  },
+  "Assets/Scripts/Script_ScriptableObjects/GameEvents/NullEvent.cs": {
+    "mtime": 1798533899.2686336,
+    "seen": 1798535882.738735,
+    "ast_hash": "1126c798fab74b9a08e239407424edee",
+    "semantic_hash": "1126c798fab74b9a08e239407424edee"
+  },
+  "Assets/Scripts/Script_ScriptableObjects/Services/PlayerPrefsSaveService.cs": {
+    "mtime": 1798533899.2924533,
+    "seen": 1798535882.7387362,
+    "ast_hash": "34ad7c8d6a4c8282d9669e2e60a88e5b",
+    "semantic_hash": "34ad7c8d6a4c8282d9669e2e60a88e5b"
+  },
+  "Assets/Scripts/Script_ScriptableObjects/UIConfigs/PanelSeqence.cs": {
+    "mtime": 1798533899.318952,
+    "seen": 1798535882.738737,
+    "ast_hash": "cc79e41fe3657b550306475874808b3f",
+    "semantic_hash": "cc79e41fe3657b550306475874808b3f"
+  },
+  "Assets/Scripts/Script_UI/AnimatorsOnly/GameOverPanelAnimator.cs": {
+    "mtime": 1798533899.4882689,
+    "seen": 1798535882.738738,
+    "ast_hash": "29dad855475afe4062f280d5b31be304",
+    "semantic_hash": "29dad855475afe4062f280d5b31be304"
+  },
+  "Assets/Scripts/Script_UI/AnimatorsOnly/GameSceneAnimationManager.cs": {
+    "mtime": 1798533899.5022275,
+    "seen": 1798535882.7387393,
+    "ast_hash": "e2abda8db39dde144976ce58311d4942",
+    "semantic_hash": "e2abda8db39dde144976ce58311d4942"
+  },
+  "Assets/Scripts/Script_UI/AnimatorsOnly/HomePanelAnimator.cs": {
+    "mtime": 1798533899.5186336,
+    "seen": 1798535882.7387404,
+    "ast_hash": "d2eb344046561f2d16787d4612fea585",
+    "semantic_hash": "d2eb344046561f2d16787d4612fea585"
+  },
+  "Assets/Scripts/Script_UI/AnimatorsOnly/RotateLoop.cs": {
+    "mtime": 1798533899.5352027,
+    "seen": 1798535882.7387414,
+    "ast_hash": "7600f7e3aa5fbd62e6bbbdffa654e505",
+    "semantic_hash": "7600f7e3aa5fbd62e6bbbdffa654e505"
+  },
+  "Assets/Scripts/Script_UI/AnimatorsOnly/TabButtonsPanelAnimator.cs": {
+    "mtime": 1798533899.5504098,
+    "seen": 1798535882.7387426,
+    "ast_hash": "fda49ef13f75ef79fbdf02edc6a47ba9",
+    "semantic_hash": "fda49ef13f75ef79fbdf02edc6a47ba9"
+  },
+  "Assets/Scripts/Script_UI/Button/CustomizeButton.cs": {
+    "mtime": 1798533899.5741317,
+    "seen": 1798535882.7387435,
+    "ast_hash": "b92c877ab4d93082644bf41bb6fac6b2",
+    "semantic_hash": "b92c877ab4d93082644bf41bb6fac6b2"
+  },
+  "Assets/Scripts/Script_UI/GameOverPanelManager.cs": {
+    "mtime": 1798533899.3640313,
+    "seen": 1798535882.738745,
+    "ast_hash": "ed7fab3d82aa337beee40a0fb2084572",
+    "semantic_hash": "ed7fab3d82aa337beee40a0fb2084572"
+  },
+  "Assets/Scripts/Script_UI/GameSceneManager.cs": {
+    "mtime": 1798533899.3811736,
+    "seen": 1798535882.7387462,
+    "ast_hash": "118299b7399dd552b3ae67e27afa1dfe",
+    "semantic_hash": "118299b7399dd552b3ae67e27afa1dfe"
+  },
+  "Assets/Scripts/Script_UI/HomePanel.cs": {
+    "mtime": 1798533899.3977869,
+    "seen": 1798535882.7387471,
+    "ast_hash": "842865a4886f5fb0fa4a201a81e8271c",
+    "semantic_hash": "842865a4886f5fb0fa4a201a81e8271c"
+  },
+  "Assets/Scripts/Script_UI/LeaderBoard/LeaaderBoardItem.cs": {
+    "mtime": 1798533899.6013446,
+    "seen": 1798535882.7387483,
+    "ast_hash": "7f8eccc665b26bc79c1c0cef32ce0491",
+    "semantic_hash": "7f8eccc665b26bc79c1c0cef32ce0491"
+  },
+  "Assets/Scripts/Script_UI/LeaderBoard/LeadeerBoardLoading.cs": {
+    "mtime": 1798533899.6210997,
+    "seen": 1798535882.7387495,
+    "ast_hash": "be14a2b9ba73d93af904a889c9e32a02",
+    "semantic_hash": "be14a2b9ba73d93af904a889c9e32a02"
+  },
+  "Assets/Scripts/Script_UI/LeaderBoard/LeaderBoardTabButton.cs": {
+    "mtime": 1798533899.6365385,
+    "seen": 1798535882.7387505,
+    "ast_hash": "8f0e953f876e49fe3185620cdae864fd",
+    "semantic_hash": "8f0e953f876e49fe3185620cdae864fd"
+  },
+  "Assets/Scripts/Script_UI/LeaderBoard/LeaderboardUIManager.cs": {
+    "mtime": 1798533899.6526058,
+    "seen": 1798535882.7387516,
+    "ast_hash": "1c254105f949ef6a67e3debc351e98f4",
+    "semantic_hash": "1c254105f949ef6a67e3debc351e98f4"
+  },
+  "Assets/Scripts/Script_UI/LoadingScene/LoadingScreen.cs": {
+    "mtime": 1798533899.676883,
+    "seen": 1798535882.7387528,
+    "ast_hash": "1f3d30de6ca7047ddd95ef98a30a6a70",
+    "semantic_hash": "1f3d30de6ca7047ddd95ef98a30a6a70"
+  },
+  "Assets/Scripts/Script_UI/LoadingScene/NameChecker.cs": {
+    "mtime": 1798533899.6944761,
+    "seen": 1798535882.738754,
+    "ast_hash": "1bbd1766a155e14091bf52188ecc152c",
+    "semantic_hash": "1bbd1766a155e14091bf52188ecc152c"
+  },
+  "Assets/Scripts/Script_UI/Share/ShareManager.cs": {
+    "mtime": 1798533899.7186213,
+    "seen": 1798535882.738755,
+    "ast_hash": "6b368c4c8b6784112449e735698a494a",
+    "semantic_hash": "6b368c4c8b6784112449e735698a494a"
+  },
+  "Assets/Scripts/Script_UI/SplashScene/SplashScreen.cs": {
+    "mtime": 1798533899.7409286,
+    "seen": 1798535882.7387562,
+    "ast_hash": "ad24a7ceb2ee16a2f90345b045807643",
+    "semantic_hash": "ad24a7ceb2ee16a2f90345b045807643"
+  },
+  "Assets/Scripts/Script_UI/TabButton.cs": {
+    "mtime": 1798533899.4477997,
+    "seen": 1798535882.7387574,
+    "ast_hash": "84c64893d410b71568330264df87f94f",
+    "semantic_hash": "84c64893d410b71568330264df87f94f"
+  },
+  "Assets/Scripts/Script_UI/TabPanel.cs": {
+    "mtime": 1798533899.4665308,
+    "seen": 1798535882.7387583,
+    "ast_hash": "1d4b9c77b8c4115938acb1b146b9fd72",
+    "semantic_hash": "1d4b9c77b8c4115938acb1b146b9fd72"
+  }
+}
