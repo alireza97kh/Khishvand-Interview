@@ -43,7 +43,7 @@ Do not change the `id` of an item that players may already own, because the save
 
 - Bugs that were already in the base game were left as they are. They are listed in part 4 of [`docs/CODE_DICTIONARY.md`](docs/CODE_DICTIONARY.md).
 - Saves are plain `PlayerPrefs`, as in the base game, so they are not protected against cheating.
-- On tablets in portrait the shop scrolls. There, change tabs with the tab buttons, not by swiping on the cards.
+- On the shop page the shop scrolls. There, change tabs with the tab buttons, not by swiping on the cards.
 
 ## Where to find things
 
