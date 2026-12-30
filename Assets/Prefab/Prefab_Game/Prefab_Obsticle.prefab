@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8072124924395362954}
   - component: {fileID: 4341951680595390002}
   - component: {fileID: 6966358507474417416}
+  - component: {fileID: 4827304278130752198}
   m_Layer: 0
   m_Name: Prefab_Obsticle
   m_TagString: Obsticle
@@ -134,3 +135,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.48}
   m_EdgeRadius: 0
+--- !u!114 &4827304278130752198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4303563343606462409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 525502002d4740d0a53e91577d5aca29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  part: 3
