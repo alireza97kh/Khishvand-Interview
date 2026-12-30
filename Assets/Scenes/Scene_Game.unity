@@ -971,6 +971,10 @@ PrefabInstance:
       propertyPath: center
       value: 
       objectReference: {fileID: 412826641}
+    - target: {fileID: 1697011044444229008, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
+      propertyPath: powerups
+      value: 
+      objectReference: {fileID: 7000623814535019769}
     - target: {fileID: 5131028281787999489, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.36
@@ -1117,6 +1121,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameUi
       objectReference: {fileID: 0}
+    - target: {fileID: 8239876719060283426, guid: 7def8176acab13a44a6e0cb4be90725b, type: 3}
+      propertyPath: shieldVisual
+      value: 
+      objectReference: {fileID: 2997321113628151028}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1253,6 +1261,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   coinText: {fileID: 1252255676}
   onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
+  onCoinsSpent: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1267,3 +1276,19 @@ SceneRoots:
   - {fileID: 1751218450}
   - {fileID: 8080801514550023644}
   - {fileID: 196771688}
+--- !u!1 &2997321113628151028 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4466030705760397234, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
+  m_PrefabInstance: {fileID: 2997321113628151026}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7000623814535019769 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8239876719060283426, guid: 7def8176acab13a44a6e0cb4be90725b, type: 3}
+  m_PrefabInstance: {fileID: 7000623814535019768}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd352360faf86bd4380950dfac382e5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

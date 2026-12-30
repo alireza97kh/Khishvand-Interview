@@ -11,6 +11,7 @@ namespace GameCore
         [SerializeField] private NullEvent OnGameEnded;
         [SerializeField] private NullEvent OnStartMoving;
         [SerializeField] private ParticleSystem dieParticle;
+        [SerializeField] private PowerupController powerups;
 
         [SerializeField] private Transform center;
         [SerializeField] private float outsideRadius = 2f;
@@ -77,7 +78,7 @@ namespace GameCore
             angle += speed * Time.deltaTime;
             angle %= 360f;
 
-            if (Input.GetMouseButtonDown(0))
+            if (Input.GetMouseButtonDown(0) && !powerups.IsTapOnButton(Input.mousePosition))
             {
                 AudioManger.AudioManager.Instance.PlaySFX(SoundType.Move);
                 isInside = !isInside;
@@ -96,10 +97,13 @@ namespace GameCore
                 return;
 
             if (other.CompareTag("Obsticle"))
-                OnGameEnded.Raise();
+            {
+                if (!powerups.TryBlockHit(other))
+                    OnGameEnded.Raise();
+            }
             else
             {
-                _score += increasedScoreByPickingStars;
+                _score += increasedScoreByPickingStars * powerups.ScoreMultiplier;
                 OnScoreChanged.Raise(_score);
                 AudioManger.AudioManager.Instance.PlaySFX(SoundType.Score);
             }
