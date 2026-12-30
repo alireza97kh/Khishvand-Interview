@@ -115,3 +115,27 @@ Traps:
 - TabPanel uses horizontal swipes, so the shop scrolls vertically only.
 - Font_Schluber has one letter case and no "/", "(", ")" or "%". Coin, shield, double-score and check icons need small new UI sprites.
 - Game colours: buttons #5EC9FF, dark blue #1C4571, active tab #007EBE, star #FE5F97, ball and trail #397FA0, ring and obstacles black, background white.
+
+## Code dictionary run (2026-12-29, test copy, from Scene_Splash)
+
+- Confirmed: home high score shows 5000 with 60000 saved; info.json score always 6000.
+- Confirmed: leaderboard ranks one too low (user at index 2020 shows 2020) and the first row keeps its line number from the names file (26, 4630).
+- Confirmed: a leaderboard tab pressed during a load lights up but loads nothing. Scrolling to the top starts at row 5 (first row y = -400), so 5 rows are blank.
+- Ruled out: errors from duplicate AudioManagers. Only one exists after each scene load. Scene_Menu has none now.
+- Before parts 2 and 3: check if RotateLoop is attached anywhere (not in the wiring dump); test the Share button (saved call names an old type, UI.Share.ShareManager); describe the bottom tab buttons as wired in Prefab_TabPanel (move sound), not in the base prefabs (PanelShowEvent).
+- Part 4: mark each bug "seen in a test run" or "from reading the code"; note that DefaultSceneLoader uses EditorPrefs, not PlayerPrefs.
+- RotateLoop: attached to nothing (no guid match in scenes, prefabs or assets).
+- Seen in test: +1 obstacle at 5000 in run 1 (4 to 5), but still 4 at 5000 in run 2 after Retry. A 0-star retry shows the last score (5000) on game over.
+- Seen in test: 5 of 31 deaths (no taps) by an obstacle younger than 0.5 s. OnGameEndEvent never fired twice in 31 deaths; no star after death.
+- Share button does call ShareManager.ShareButton (old type name in the prefab is harmless). Screenshot step cannot run in batch mode.
+- Own bug: Coins text in Prefab_GameOverUI is a child of PlayerName at y -100, so the 1500 px hide offset leaves it on screen at 1440x3120 and up (calculated: centre 3063 of 3120). It is a prefab position fix.
+- GameVisualScaleOnLandscape.OnRectTransformDimensionsChange never runs: the object has a plain Transform.
+- Seen in test (forced): if OnSceneMenuAnimationEnd fires before Scene_Game is loaded, UnloadSceneAsync refuses (last loaded scene), Scene_Menu stays, and Retry loads a second Scene_Game (2 balls, 2 EventSystems). The menu exit animation is 1 s.
+- Seen in test (1080x1920, 15 rows in view): blank rows on top at scroll 1.00 / 0.90 / 0.75 / 0.61 / 0.50 = 5 / 3 / 2 / 1 / 0. Cause: the +5 in LeaderboardUIManager.cs:97.
+- Seen in test: name of 3 spaces is saved; character limit 0. Swipe left on the last tab while on Weekly raises Daily.
+- Seen in test: pressing Save twice loads the menu only once, with DOTween warnings only.
+- By reading: LeaderBoardItem saves PlayerRank on every scroll update of the user row; PlayerPrefsManager.cs:145 deletes the key before checking the value, and line 139 passes the empty edit text instead of the saved number.
+- docs/CODE_DICTIONARY.md part 4 is now the main bug list (17 bugs, new numbers). The old numbers in this file are outdated.
+- The fixes for bugs 1 to 15 are in scratchpad fix.py, which reads the project scripts and writes only to the test copy. Test run: 0 failures; 0 of 23 deaths by a young obstacle (was 5 of 31); landscape gap 20 degrees (was 6.5).
+- Bug 2 needs a ball reference set in Scene_Game. Bug 6 needs OnStartGameEvent set on GameOverPanelManager.
+- Bug 8 is not a prefab fix: any text near the screen centre needs more than 1500 px on a 3120 px tall screen.

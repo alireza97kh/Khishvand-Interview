@@ -203,6 +203,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &194161743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683307824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b46e5b593cdc46eab0a7be863c3cd407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  onStartMoving: {fileID: 11400000, guid: 30e25eb3e35a48e4eaf85de946547ee8, type: 2}
+  onScoreChanged: {fileID: 11400000, guid: db30db1ce9eefb04ab40230346534c26, type: 2}
+  onGameEnded: {fileID: 11400000, guid: 5ccc7e5964b70384f887f7cae16219e1, type: 2}
+  onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
+--- !u!4 &196771688
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683307824}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &200725289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683307824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc8e4df319ec4ea9ad394ff8eebdaa90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  coinText: {fileID: 1252255676}
+  onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
+  onCoinsSpent: {fileID: 0}
 --- !u!4 &412826641 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7798206852334355926, guid: 99c3706f84812fd40a06961f929dae6e, type: 3}
@@ -425,6 +471,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1252255676 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1131131835611667200, guid: 97e87851f85118e49abf4bfdafd5166a, type: 3}
+  m_PrefabInstance: {fileID: 2636724675807617647}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &1264824771 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4802013832703115736, guid: 97e87851f85118e49abf4bfdafd5166a, type: 3}
@@ -482,6 +539,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7418eebce01d466a8efe38c0eb9387c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1683307824
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 196771688}
+  - component: {fileID: 194161743}
+  - component: {fileID: 200725289}
+  m_Layer: 0
+  m_Name: RunCoinCounter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &1751218448
 GameObject:
   m_ObjectHideFlags: 0
@@ -975,6 +1050,10 @@ PrefabInstance:
       propertyPath: powerups
       value: 
       objectReference: {fileID: 7000623814535019769}
+    - target: {fileID: 1697011044444229008, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
+      propertyPath: increasedScoreByPickingStars
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5131028281787999489, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.36
@@ -1027,6 +1106,11 @@ PrefabInstance:
 --- !u!4 &2997321113628151027 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5131028281787999489, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
+  m_PrefabInstance: {fileID: 2997321113628151026}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2997321113628151028 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4466030705760397234, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
   m_PrefabInstance: {fileID: 2997321113628151026}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &7000623814535019768
@@ -1130,6 +1214,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7def8176acab13a44a6e0cb4be90725b, type: 3}
+--- !u!114 &7000623814535019769 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8239876719060283426, guid: 7def8176acab13a44a6e0cb4be90725b, type: 3}
+  m_PrefabInstance: {fileID: 7000623814535019768}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd352360faf86bd4380950dfac382e5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &8080801514550023644
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1187,81 +1282,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4933a25b43e9809419c8dae45d96d63a, type: 3}
---- !u!114 &1252255676 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1131131835611667200, guid: 97e87851f85118e49abf4bfdafd5166a, type: 3}
-  m_PrefabInstance: {fileID: 2636724675807617647}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!1 &1683307824
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 196771688}
-  - component: {fileID: 194161743}
-  - component: {fileID: 200725289}
-  m_Layer: 0
-  m_Name: RunCoinCounter
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &196771688
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1683307824}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &194161743
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1683307824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b46e5b593cdc46eab0a7be863c3cd407, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  onStartMoving: {fileID: 11400000, guid: 30e25eb3e35a48e4eaf85de946547ee8, type: 2}
-  onScoreChanged: {fileID: 11400000, guid: db30db1ce9eefb04ab40230346534c26, type: 2}
-  onGameEnded: {fileID: 11400000, guid: 5ccc7e5964b70384f887f7cae16219e1, type: 2}
-  onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
---- !u!114 &200725289
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1683307824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc8e4df319ec4ea9ad394ff8eebdaa90, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  coinText: {fileID: 1252255676}
-  onCoinsEarned: {fileID: 11400000, guid: ed9c2f1e1aa748e69eb98ac7be7839dd, type: 2}
-  onCoinsSpent: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1276,19 +1296,3 @@ SceneRoots:
   - {fileID: 1751218450}
   - {fileID: 8080801514550023644}
   - {fileID: 196771688}
---- !u!1 &2997321113628151028 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4466030705760397234, guid: fc4f464ef4dd3b1489e12f02e3c0cff0, type: 3}
-  m_PrefabInstance: {fileID: 2997321113628151026}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &7000623814535019769 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8239876719060283426, guid: 7def8176acab13a44a6e0cb4be90725b, type: 3}
-  m_PrefabInstance: {fileID: 7000623814535019768}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd352360faf86bd4380950dfac382e5a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 

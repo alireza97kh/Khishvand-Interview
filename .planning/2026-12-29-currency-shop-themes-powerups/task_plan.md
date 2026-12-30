@@ -6,11 +6,11 @@ Add per-run currency, a shop, ball/ring themes and in-run powerups to the existi
 
 ## Next Step
 
-Currency is done. Wait for the user to check it and choose the next step (shop, with or without new icons, or bug fixes).
+Wait for the user: they test Builds/TrickyRing.apk on a phone, record demo/demo.mp4, commit and hand in. Fix only what the phone test shows. Do not fix or offer the known bugs.
 
 ## Current Phase
 
-Phase 4
+Phase 7
 
 ## Ground rules (from the user)
 
@@ -34,13 +34,13 @@ Phase 4
 - [x] Write findings, bug list and touch list
 - **Status:** complete
 
-### Phase 2: Decisions and optional bug fixes
+### Phase 2: Decisions
 
 - [x] User answers the Key Questions (1-4, see below)
 - [x] User approves the shop design draft
-- [ ] User picks which bugs to fix, if any
-- [ ] Approved fixes made and checked in Play Mode
-- **Status:** pending
+- **Status:** complete
+
+Skipped on purpose (user, 2026-12-29): the bugs in docs/CODE_DICTIONARY.md stay unfixed, because the interviewers may ask the user to fix them live.
 
 ### Phase 3: Currency per run
 
@@ -51,32 +51,32 @@ Phase 4
 
 ### Phase 4: Shop
 
-- [ ] Shop contents read from a JSON file (sections, order, items, prices, colours), loaded in a way that works in an APK
-- [ ] New shop script in Prefab_ShopPanel (replaces "Coming Soon ..."), portrait and landscape
-- [ ] Buy, own, equip, not-enough-coins states saved
-- **Status:** pending
+- [x] Shop contents read from a JSON file (sections, order, items, prices, colours), loaded in a way that works in an APK
+- [x] New shop script in Prefab_ShopPanel (replaces "Coming Soon ..."), portrait and landscape
+- [x] Buy, own, equip, not-enough-coins states saved
+- **Status:** complete
 
 ### Phase 5: Ball and ring themes
 
-- [ ] New theme script: player theme sets ball and trail, world theme sets ring and obstacles, applied in Awake
-- [ ] Theme still correct after death and retry
-- **Status:** pending
+- [x] New theme script: player theme sets ball and trail, world theme sets ring and obstacles, applied in Awake
+- [x] Theme still correct after death and retry
+- **Status:** complete
 
 ### Phase 6: In-run powerups
 
-- [ ] BallController.cs edit approved by the user
-- [ ] HUD buttons for Shield (one hit) and Double Score (timed), usable only during an active run
-- [ ] Unused counts saved
-- [ ] Effects always cleared at run end
-- **Status:** pending
+- [x] BallController.cs edit approved by the user
+- [x] HUD buttons for Shield (one hit) and Double Score (timed), usable only during an active run
+- [x] Unused counts saved
+- [x] Effects always cleared at run end
+- **Status:** complete
 
 ### Phase 7: Android check and hand-in
 
-- [ ] APK built and installed on a device by the user
-- [ ] Save, shop, themes and powerups checked on the device
-- [ ] README.md, architecture note (max 1 page), /ai-log with an index of files and tools, /demo screen capture
-- [ ] Add the full chat transcript to /ai-log (remove the email first) and PNGs of the shop design, because the design link is private
-- **Status:** pending
+- [x] APK built (Builds/TrickyRing.apk, ignored by git)
+- [x] README.md, architecture note (max 1 page), /ai-log with index, full chat and design image
+- [ ] APK installed and tried on a phone by the user (taps, save after closing the app)
+- [ ] /demo screen capture recorded by the user
+- **Status:** in_progress
 
 ## Key Questions
 
@@ -84,10 +84,10 @@ Phase 4
 2. Answered: colour changes only. Player theme = ball and trail. World theme = ring and obstacles.
 3. Answered: exactly two powerups, Shield (one hit) and Double Score (timed). No slow motion.
 4. Answered: bought in the shop only, used from HUD buttons during a run.
-5. Open: fix the confirmed bugs first, or leave them?
+5. Answered: no bugs. They stay for the live interview.
 6. Design approved with the draft prices (5, 8, 25, 40, 30, 50) and 10 s Double Score. They stay easy to change in the JSON.
 7. Working choice, not confirmed by the user: Double Score does not double coins.
-8. Open: may the shop use four small new UI icons (coin, shield, 2x, check)?
+8. Answered: yes, four new icons.
 
 ## Decisions Made
 
